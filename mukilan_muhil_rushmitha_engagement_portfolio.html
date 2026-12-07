@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="ta" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>மண உறுதி விழா | U. R. Mukilan &amp; K. Muhil Rushmitha</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Tamil, Noto Serif Tamil, Cinzel Decorative, Cormorant Garamond, Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Noto+Serif+Tamil:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        royal: {
+                            950: '#140303',
+                            900: '#2A080C',
+                            800: '#3D0C11',
+                            700: '#591212',
+                        },
+                        gold: {
+                            100: '#FFF8DC',
+                            200: '#F3E5AB',
+                            300: '#F3D060',
+                            400: '#E5B83B',
+                            500: '#D4AF37',
+                            600: '#AA821C',
+                            700: '#7C5B0C',
+                        }
+                    },
+                    fontFamily: {
+                        tamil: ['"Noto Sans Tamil"', 'sans-serif'],
+                        tamilSerif: ['"Noto Serif Tamil"', '"Noto Sans Tamil"', 'serif'],
+                        display: ['"Cinzel Decorative"', '"Noto Serif Tamil"', 'serif'],
+                        serif: ['"Cormorant Garamond"', '"Noto Serif Tamil"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', '"Noto Sans Tamil"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Strict Mobile Viewport & Box Sizing Discipline */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: #160407;
+            background-image:
+                radial-gradient(circle at 50% 0%, rgba(122, 24, 38, 0.55) 0%, transparent 55%),
+                radial-gradient(circle at 15% 35%, rgba(212, 175, 55, 0.09) 0%, transparent 45%),
+                radial-gradient(circle at 85% 65%, rgba(158, 36, 52, 0.25) 0%, transparent 50%),
+                radial-gradient(circle at 50% 100%, rgba(89, 18, 28, 0.5) 0%, #120204 85%);
+            background-attachment: fixed;
+            color: #FFF8DC;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Tamil', sans-serif;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* Subtle Silk Damask & Filigree Geometric Texture Overlay */
+        .royal-silk-pattern {
+            background-image:
+                radial-gradient(circle at 25px 25px, rgba(212, 175, 55, 0.055) 1.5px, transparent 0),
+                radial-gradient(circle at 75px 75px, rgba(243, 229, 171, 0.045) 1.5px, transparent 0),
+                linear-gradient(45deg, rgba(212, 175, 55, 0.025) 25%, transparent 25%, transparent 75%, rgba(212, 175, 55, 0.025) 75%),
+                linear-gradient(-45deg, rgba(212, 175, 55, 0.025) 25%, transparent 25%, transparent 75%, rgba(212, 175, 55, 0.025) 75%);
+            background-size: 100px 100px;
+        }
+
+        /* Ambient Soft Light Orbs */
+        @keyframes ambientBreath {
+            0%, 100% { opacity: 0.35; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.08); }
+        }
+
+        .ambient-orb {
+            animation: ambientBreath 8s ease-in-out infinite;
+        }
+
+        /* Tamil Typography & Responsive Fluid Sizing */
+        :lang(ta) {
+            line-height: 1.65;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .hero-title-fluid {
+            font-size: clamp(1.5rem, 6.8vw, 3.25rem);
+            line-height: 1.45;
+            overflow-wrap: break-word;
+        }
+
+        .section-title-fluid {
+            font-size: clamp(1.3rem, 5.5vw, 2.25rem);
+            line-height: 1.45;
+            overflow-wrap: break-word;
+        }
+
+        .couple-name-fluid {
+            font-size: clamp(1.2rem, 5vw, 1.5rem);
+            line-height: 1.45;
+            overflow-wrap: break-word;
+        }
+
+        /* Metallic Gold Text Gradient */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FFF3B8 0%, #E5B83B 35%, #F3E5AB 55%, #C69320 80%, #F9E596 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: shimmerText 4s linear infinite;
+        }
+
+        @keyframes shimmerText {
+            0% { background-position: 0% center; }
+            100% { background-position: 200% center; }
+        }
+
+        /* Ornate Gold Border & Glow */
+        .royal-card {
+            background: linear-gradient(155deg, rgba(58, 12, 20, 0.78) 0%, rgba(26, 5, 10, 0.9) 100%);
+            border: 1px solid rgba(229, 184, 59, 0.32);
+            box-shadow: 0 18px 40px -8px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(255, 248, 220, 0.12), inset 0 0 28px rgba(212, 175, 55, 0.06);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .royal-card:hover {
+            border-color: rgba(243, 208, 96, 0.68);
+            box-shadow: 0 24px 48px -8px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 248, 220, 0.2), 0 0 28px rgba(212, 175, 55, 0.18);
+        }
+
+        /* Wrap-Open Curtain Animation (Dynamic Viewport Height for Mobile) */
+        #wrap-overlay {
+            min-height: 100vh;
+            min-height: 100dvh;
+            height: 100dvh;
+            width: 100%;
+            max-width: 100vw;
+            padding-top: env(safe-area-inset-top);
+            padding-bottom: env(safe-area-inset-bottom);
+            perspective: 1500px;
+            transition: opacity 0.9s ease, visibility 0.9s ease;
+        }
+
+        .wrap-panel-left {
+            transition: transform 1.25s cubic-bezier(0.77, 0, 0.175, 1);
+            transform-origin: left center;
+            background: radial-gradient(circle at right center, #4A0D0D 0%, #240505 70%, #140202 100%);
+            border-right: 2px solid #D4AF37;
+        }
+
+        .wrap-panel-right {
+            transition: transform 1.25s cubic-bezier(0.77, 0, 0.175, 1);
+            transform-origin: right center;
+            background: radial-gradient(circle at left center, #4A0D0D 0%, #240505 70%, #140202 100%);
+            border-left: 2px solid #D4AF37;
+        }
+
+        #wrap-overlay.unwrapped .wrap-panel-left {
+            transform: translateX(-102%) rotateY(-25deg);
+        }
+
+        #wrap-overlay.unwrapped .wrap-panel-right {
+            transform: translateX(102%) rotateY(25deg);
+        }
+
+        #wrap-overlay.unwrapped .wrap-center-seal {
+            transform: scale(1.4) rotate(15deg);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .wrap-center-seal {
+            transition: transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.6s ease;
+        }
+
+        /* Seal Pulse Ring */
+        @keyframes sealPulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 22px rgba(212, 175, 55, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+        }
+
+        .seal-pulse {
+            animation: sealPulse 2.4s infinite;
+        }
+
+        /* Portrait Floating & Halo Spin */
+        @keyframes floatPortrait {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .animate-float-slow {
+            animation: floatPortrait 5s ease-in-out infinite;
+        }
+
+        .animate-float-delayed {
+            animation: floatPortrait 5.5s ease-in-out 1.2s infinite;
+        }
+
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .animate-spin-mandala {
+            animation: spinSlow 36s linear infinite;
+        }
+
+        /* Lamp Flame Flicker */
+        @keyframes flameFlicker {
+            0%, 100% { transform: scale(1) rotate(-1deg); opacity: 0.95; }
+            25% { transform: scale(1.06, 0.96) rotate(2deg); opacity: 1; }
+            50% { transform: scale(0.96, 1.05) rotate(-2deg); opacity: 0.9; }
+            75% { transform: scale(1.04) rotate(1deg); opacity: 1; }
+        }
+
+        .lamp-flame {
+            transform-origin: center bottom;
+            animation: flameFlicker 1.8s ease-in-out infinite;
+        }
+
+        /* Scroll Reveal Utility */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Heart Burst Particle */
+        @keyframes heartFloatUp {
+            0% { transform: translateY(0) scale(0.6); opacity: 1; }
+            100% { transform: translateY(-90px) scale(1.3); opacity: 0; }
+        }
+
+        .heart-particle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            animation: heartFloatUp 1.2s ease-out forwards;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #140303;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #7C5B0C;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-royal-950 relative">
+
+    <!-- Multi-Layered Elegant Temple-Silk & Candlelight Backdrop -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <!-- Subtle Silk Damask Pattern -->
+        <div class="absolute inset-0 royal-silk-pattern opacity-90"></div>
+
+        <!-- Top Royal Halo Glow -->
+        <div class="ambient-orb absolute -top-28 left-1/2 -translate-x-1/2 w-[34rem] sm:w-[54rem] h-[24rem] sm:h-[32rem] rounded-full bg-gradient-to-b from-amber-500/15 via-rose-800/15 to-transparent blur-3xl"></div>
+
+        <!-- Center Mandala Watermark Silhouette -->
+        <svg class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[30rem] sm:w-[48rem] h-[30rem] sm:h-[48rem] text-gold-400/[0.045] animate-spin-mandala" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="0.6">
+            <circle cx="100" cy="100" r="95" stroke-dasharray="3 3"/>
+            <circle cx="100" cy="100" r="80"/>
+            <circle cx="100" cy="100" r="62" stroke-dasharray="2 2"/>
+            <circle cx="100" cy="100" r="44"/>
+            <path d="M100 5 L110 38 L142 22 L132 56 L168 62 L142 86 L178 100 L142 114 L168 138 L132 144 L142 178 L110 162 L100 195 L90 162 L58 178 L68 144 L32 138 L58 114 L22 100 L58 86 L32 62 L68 56 L58 22 L90 38 Z"/>
+        </svg>
+
+        <!-- Bottom Warm Lamp Glow -->
+        <div class="ambient-orb absolute -bottom-32 left-1/2 -translate-x-1/2 w-[30rem] sm:w-[50rem] h-[20rem] rounded-full bg-gradient-to-t from-amber-600/15 via-rose-900/15 to-transparent blur-3xl" style="animation-delay: 4s;"></div>
+    </div>
+
+    <!-- Background Interactive Particle Canvas (Petals & Golden Sparkles) -->
+    <canvas id="festive-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-10"></canvas>
+
+    <!-- =====================================================================
+         FLOATING TOP BAR: BILINGUAL TOGGLE (TAMIL / ENGLISH)
+    ====================================================================== -->
+    <header style="padding-top: max(0.65rem, env(safe-area-inset-top));" class="fixed top-0 left-0 right-0 z-50 px-3 sm:px-6 pb-2 flex items-center justify-between gap-2 pointer-events-none bg-gradient-to-b from-royal-950/90 via-royal-950/60 to-transparent">
+        <!-- Couple Monogram Badge -->
+        <a href="#top" class="pointer-events-auto min-w-0 flex items-center gap-1.5 sm:gap-2 bg-royal-950/90 border border-gold-500/45 backdrop-blur-md px-2.5 sm:px-3.5 py-1.5 rounded-full shadow-lg">
+            <span class="shrink-0 w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-royal-950 font-extrabold text-[11px] sm:text-xs flex items-center justify-center shadow-inner">M</span>
+            <span class="truncate text-[11px] sm:text-sm font-semibold text-gold-200 tracking-tight sm:tracking-wide" data-i18n="navBrand">முகிலன் ❤️ முகில்ருஷ்மிதா</span>
+        </a>
+
+        <!-- Language Switcher Pill -->
+        <div class="pointer-events-auto shrink-0 flex items-center bg-royal-950/95 border border-gold-400/65 rounded-full p-0.5 sm:p-1 shadow-[0_4px_20px_rgba(0,0,0,0.85)] backdrop-blur-md" role="group" aria-label="Language Switcher">
+            <button id="btn-lang-ta" onclick="setLanguage('ta')" class="px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[11px] sm:text-sm font-bold transition-all duration-300 bg-gradient-to-r from-gold-500 to-gold-300 text-royal-950 shadow">
+                தமிழ்
+            </button>
+            <button id="btn-lang-en" onclick="setLanguage('en')" class="px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[11px] sm:text-sm font-bold transition-all duration-300 text-gold-200 hover:text-white">
+                English
+            </button>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         1. ROYAL "WRAP OPEN" INVITATION COVER OVERLAY
+    ====================================================================== -->
+    <div id="wrap-overlay" class="fixed inset-0 z-40 flex items-center justify-center overflow-hidden px-4">
+        <!-- Left Silk Curtain Panel -->
+        <div class="wrap-panel-left absolute inset-y-0 left-0 w-1/2 flex items-center justify-end overflow-hidden">
+            <!-- Ornate Mandala Watermark Left -->
+            <svg class="w-56 h-56 sm:w-96 sm:h-96 text-gold-500/15 -mr-28 sm:-mr-48 animate-spin-mandala" viewBox="0 0 200 200" fill="currentColor">
+                <path d="M100 0 L112 35 L145 20 L135 55 L170 60 L145 85 L180 100 L145 115 L170 140 L135 145 L145 180 L112 165 L100 200 L88 165 L55 180 L65 145 L30 140 L55 115 L20 100 L55 85 L30 60 L65 55 L55 20 L88 35 Z"/>
+                <circle cx="100" cy="100" r="65" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+                <circle cx="100" cy="100" r="45" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            <!-- Vertical Gold Ribbon Trim -->
+            <div class="h-full w-2.5 sm:w-5 bg-gradient-to-r from-gold-700 via-gold-300 to-gold-600 shadow-[0_0_20px_rgba(212,175,55,0.6)]"></div>
+        </div>
+
+        <!-- Right Silk Curtain Panel -->
+        <div class="wrap-panel-right absolute inset-y-0 right-0 w-1/2 flex items-center justify-start overflow-hidden">
+            <!-- Vertical Gold Ribbon Trim -->
+            <div class="h-full w-2.5 sm:w-5 bg-gradient-to-l from-gold-700 via-gold-300 to-gold-600 shadow-[0_0_20px_rgba(212,175,55,0.6)]"></div>
+            <!-- Ornate Mandala Watermark Right -->
+            <svg class="w-56 h-56 sm:w-96 sm:h-96 text-gold-500/15 -ml-28 sm:-ml-48 animate-spin-mandala" viewBox="0 0 200 200" fill="currentColor">
+                <path d="M100 0 L112 35 L145 20 L135 55 L170 60 L145 85 L180 100 L145 115 L170 140 L135 145 L145 180 L112 165 L100 200 L88 165 L55 180 L65 145 L30 140 L55 115 L20 100 L55 85 L30 60 L65 55 L55 20 L88 35 Z"/>
+                <circle cx="100" cy="100" r="65" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+                <circle cx="100" cy="100" r="45" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+        </div>
+
+        <!-- Horizontal Silk Ribbon Band -->
+        <div class="wrap-center-seal absolute inset-x-0 h-14 sm:h-20 bg-gradient-to-b from-gold-700/80 via-gold-400/90 to-gold-700/80 border-y-2 border-gold-200 shadow-2xl pointer-events-none"></div>
+
+        <!-- Center Royal Wax Seal & Unwrap Trigger -->
+        <div class="wrap-center-seal relative z-20 flex flex-col items-center justify-center text-center w-full max-w-sm mx-auto px-2">
+            <div class="mb-4 px-3.5 py-1.5 rounded-full bg-royal-950/90 border border-gold-400/60 text-gold-200 text-xs sm:text-sm font-medium shadow-lg max-w-full">
+                <span data-i18n="coverTopTag">✨ அன்புடன் அழைக்கிறோம் ✨</span>
+            </div>
+
+            <!-- Interactive Royal Seal Button -->
+            <button onclick="unwrapInvitation()" class="seal-pulse group relative w-44 h-44 sm:w-52 sm:h-52 rounded-full bg-gradient-to-br from-gold-200 via-gold-500 to-gold-700 p-1.5 shadow-[0_0_50px_rgba(212,175,55,0.65)] cursor-pointer focus:outline-none active:scale-95 transition-transform">
+                <div class="w-full h-full rounded-full bg-gradient-to-b from-royal-800 to-royal-950 border-2 border-gold-300 flex flex-col items-center justify-center p-3.5 sm:p-4 relative overflow-hidden">
+                    <!-- Inner Decorative Ring -->
+                    <div class="absolute inset-2 rounded-full border border-dashed border-gold-400/50 animate-spin-mandala"></div>
+                    
+                    <span class="text-[11px] sm:text-xs tracking-wider text-gold-300 font-bold mb-0.5 px-2 leading-snug" data-i18n="coverCeremony">மண உறுதி விழா</span>
+                    <div class="font-display text-2xl sm:text-3xl font-black gold-gradient-text tracking-wider my-0.5">
+                        M &amp; M
+                    </div>
+                    <span class="text-[11px] sm:text-xs text-gold-100/90 font-semibold mt-0.5" data-i18n="coverDate">13 • 12 • 2026</span>
+                    
+                    <span class="mt-2 inline-flex items-center gap-1 px-3 py-1 rounded-full bg-gold-500 text-royal-950 text-[11px] sm:text-xs font-extrabold shadow group-hover:bg-gold-300 transition-colors">
+                        <span data-i18n="tapToOpen">திறக்கவும்</span>
+                        <svg class="w-3.5 h-3.5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                    </span>
+                </div>
+            </button>
+
+            <p class="mt-5 text-xs sm:text-sm text-gold-200 bg-royal-950/90 px-4 py-2 rounded-2xl border border-gold-500/35 shadow-md leading-relaxed max-w-xs sm:max-w-sm mx-auto" data-i18n="coverHint">
+                அழைப்பிதழைத் திறக்க முத்திரையைத் தொடவும்
+            </p>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         MAIN PORTFOLIO CONTENT (REVEALED AFTER UNWRAP)
+    ====================================================================== -->
+    <main id="top" style="padding-bottom: max(4rem, env(safe-area-inset-bottom));" class="relative z-20 min-h-screen w-full overflow-x-hidden">
+
+        <!-- Festive Mango-Leaf & Marigold Thoranam Garland Top Decoration (Cleared below fixed header) -->
+        <div class="w-full overflow-hidden pt-16 sm:pt-20 pointer-events-none select-none">
+            <svg class="w-full h-11 sm:h-16" viewBox="0 0 1200 90" preserveAspectRatio="none">
+                <defs>
+                    <radialGradient id="marigoldGrad" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#FFE066"/>
+                        <stop offset="65%" stop-color="#FF9900"/>
+                        <stop offset="100%" stop-color="#CC5200"/>
+                    </radialGradient>
+                    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#4CAF50"/>
+                        <stop offset="100%" stop-color="#1B5E20"/>
+                    </linearGradient>
+                </defs>
+                <!-- Garland Swags -->
+                <path d="M0,5 Q150,65 300,5 Q450,65 600,5 Q750,65 900,5 Q1050,65 1200,5" fill="none" stroke="#F9A825" stroke-width="6" stroke-dasharray="10 4"/>
+                <!-- Mango Leaves & Marigold Drops -->
+                <g fill="url(#leafGrad)">
+                    <path d="M75,26 Q65,55 75,72 Q85,55 75,26 Z"/>
+                    <path d="M225,26 Q215,55 225,72 Q235,55 225,26 Z"/>
+                    <path d="M375,26 Q365,55 375,72 Q385,55 375,26 Z"/>
+                    <path d="M525,26 Q515,55 525,72 Q535,55 525,26 Z"/>
+                    <path d="M675,26 Q665,55 675,72 Q685,55 675,26 Z"/>
+                    <path d="M825,26 Q815,55 825,72 Q835,55 825,26 Z"/>
+                    <path d="M975,26 Q965,55 975,72 Q985,55 975,26 Z"/>
+                    <path d="M1125,26 Q1115,55 1125,72 Q1135,55 1125,26 Z"/>
+                </g>
+                <g fill="url(#marigoldGrad)">
+                    <circle cx="150" cy="35" r="12"/>
+                    <circle cx="150" cy="54" r="9"/>
+                    <circle cx="450" cy="35" r="12"/>
+                    <circle cx="450" cy="54" r="9"/>
+                    <circle cx="750" cy="35" r="12"/>
+                    <circle cx="750" cy="54" r="9"/>
+                    <circle cx="1050" cy="35" r="12"/>
+                    <circle cx="1050" cy="54" r="9"/>
+                </g>
+            </svg>
+        </div>
+
+        <!-- =====================================================================
+             SECTION 1: HERO & THIRUKKURAL BLESSING
+        ====================================================================== -->
+        <section class="w-full max-w-4xl mx-auto px-4 pt-2 pb-8 sm:pb-10 text-center">
+            <!-- Thirukkural Quote Banner -->
+            <div class="royal-card rounded-3xl p-4 sm:p-6 mb-7 sm:mb-8 relative overflow-hidden">
+                <div class="text-gold-400 text-[11px] sm:text-xs uppercase tracking-widest font-bold mb-1.5" data-i18n="kuralLabel">
+                    திருக்குறள் • அறத்துப்பால்
+                </div>
+                <blockquote class="font-tamilSerif text-sm sm:text-lg md:text-xl font-bold text-gold-100 leading-relaxed" data-i18n="thirukkural">
+                    “அன்பும் அறனும் உடைத்தாயின் இல்வாழ்க்கை<br class="hidden sm:inline"> பண்பும் பயனும் அது.”
+                </blockquote>
+            </div>
+
+            <!-- Event Title Header with Animated Rings Icon -->
+            <div class="flex flex-col items-center justify-center mb-6 px-1">
+                <!-- Interlocking Wedding Rings SVG -->
+                <div class="w-14 h-14 sm:w-20 sm:h-20 mb-3 flex items-center justify-center rounded-full bg-gold-500/10 border border-gold-400/40 shadow-[0_0_30px_rgba(212,175,55,0.25)]">
+                    <svg class="w-10 h-10 sm:w-14 sm:h-14" viewBox="0 0 80 60" fill="none">
+                        <circle cx="30" cy="34" r="16" stroke="#F9E596" stroke-width="3.5"/>
+                        <circle cx="50" cy="34" r="16" stroke="#D4AF37" stroke-width="3.5"/>
+                        <!-- Diamond on Top -->
+                        <polygon points="50,8 57,15 50,20 43,15" fill="#FFF8DC" stroke="#D4AF37" stroke-width="1.5"/>
+                        <path d="M46,15 L54,15 M50,8 L50,20" stroke="#D4AF37" stroke-width="1"/>
+                    </svg>
+                </div>
+
+                <span class="text-xs sm:text-sm tracking-widest text-gold-300 font-bold mb-1" data-i18n="auspiciousSub">
+                    சுப முகூர்த்த அழைப்பிதழ்
+                </span>
+                <h1 class="font-tamilSerif hero-title-fluid font-black gold-gradient-text tracking-normal sm:tracking-wide py-1 px-2 drop-shadow-[0_4px_12px_rgba(0,0,0,0.85)]" data-i18n="mainEventTitle">
+                    மண உறுதி விழா
+                </h1>
+                <p class="mt-2 text-xs sm:text-base text-gold-200/90 max-w-md sm:max-w-xl mx-auto leading-relaxed px-2" data-i18n="heroSubtitle">
+                    இரு இதயங்கள் இணையும் இனிய தருணத்தில் தங்கள் அன்பையும் ஆசிகளையும் வழங்க அன்புடன் அழைக்கின்றோம்.
+                </p>
+            </div>
+
+            <!-- =================================================================
+                 ANIMATED COUPLE PORTRAITS SHOWCASE (PORTFOLIO HERO)
+            ================================================================== -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 mt-6 sm:mt-8 max-w-sm sm:max-w-md md:max-w-none mx-auto items-stretch">
+                
+                <!-- GROOM PORTFOLIO CARD -->
+                <div class="royal-card rounded-3xl p-5 sm:p-7 flex flex-col items-center text-center relative group transition-all duration-500 animate-float-slow">
+                    <!-- Corner Flourishes -->
+                    <span class="absolute top-3 left-3 w-4 h-4 sm:w-5 sm:h-5 border-t-2 border-l-2 border-gold-400/70 rounded-tl-lg"></span>
+                    <span class="absolute top-3 right-3 w-4 h-4 sm:w-5 sm:h-5 border-t-2 border-r-2 border-gold-400/70 rounded-tr-lg"></span>
+
+                    <!-- Animated Royal Frame & Portrait -->
+                    <div class="relative w-40 h-40 sm:w-48 sm:h-48 mx-auto mb-4">
+                        <!-- Spinning Mandala Halo -->
+                        <svg class="absolute -inset-2.5 w-[calc(100%+20px)] h-[calc(100%+20px)] text-gold-400/40 animate-spin-mandala pointer-events-none" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="100" cy="100" r="92" stroke-dasharray="6 4"/>
+                            <circle cx="100" cy="100" r="84"/>
+                        </svg>
+
+                        <!-- Portrait Container -->
+                        <div id="groom-frame" class="relative w-full h-full rounded-full overflow-hidden border-4 border-gold-400 shadow-[0_0_30px_rgba(212,175,55,0.45)] bg-gradient-to-b from-amber-900 to-royal-950">
+                            <!-- Groom Uploaded Image with Seamless SVG Fallback -->
+                            <img src="groom.jpg" alt="U. R. Mukilan" class="w-full h-full object-cover object-top" onerror="this.style.display='none'; document.getElementById('groom-svg-portrait').classList.remove('hidden');">
+                            <!-- Custom Illustrated SVG Portrait Fallback of Groom -->
+                            <svg id="groom-svg-portrait" class="hidden w-full h-full object-cover" viewBox="0 0 240 240">
+                                <defs>
+                                    <radialGradient id="groomBg" cx="50%" cy="40%" r="60%">
+                                        <stop offset="0%" stop-color="#1B4332"/>
+                                        <stop offset="65%" stop-color="#081C15"/>
+                                        <stop offset="100%" stop-color="#1E0704"/>
+                                    </radialGradient>
+                                    <linearGradient id="skinToneGroom" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#C88A5D"/>
+                                        <stop offset="100%" stop-color="#9E623A"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="240" height="240" fill="url(#groomBg)"/>
+                                <circle cx="35" cy="45" r="4" fill="#FFD60A" opacity="0.8"/>
+                                <circle cx="205" cy="60" r="4.5" fill="#FFD60A" opacity="0.8"/>
+                                <circle cx="190" cy="30" r="3.5" fill="#FFD60A" opacity="0.8"/>
+                                <path d="M35,240 C40,185 75,172 120,172 C165,172 200,185 205,240 Z" fill="#18181B"/>
+                                <path d="M92,172 L120,202 L148,172" fill="#27272A" stroke="#3F3F46" stroke-width="2"/>
+                                <line x1="120" y1="202" x2="120" y2="235" stroke="#D4D4D8" stroke-width="2.5"/>
+                                <rect x="103" y="138" width="34" height="40" rx="14" fill="#9E623A"/>
+                                <path d="M82,85 C82,55 158,55 158,85 L155,120 C153,144 136,156 120,156 C104,156 87,144 85,120 Z" fill="url(#skinToneGroom)"/>
+                                <ellipse cx="80" cy="108" rx="6" ry="12" fill="#A5683E"/>
+                                <ellipse cx="160" cy="108" rx="6" ry="12" fill="#A5683E"/>
+                                <path d="M78,92 C72,62 90,34 126,34 C156,34 168,54 162,88 C158,72 146,66 124,67 C100,68 85,76 78,92 Z" fill="#181211"/>
+                                <path d="M93,93 Q104,89 113,93" stroke="#181211" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+                                <path d="M127,93 Q136,89 147,93" stroke="#181211" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+                                <ellipse cx="103" cy="102" rx="6" ry="3.8" fill="#FFF"/>
+                                <circle cx="104" cy="102" r="2.8" fill="#1A110B"/>
+                                <ellipse cx="137" cy="102" rx="6" ry="3.8" fill="#FFF"/>
+                                <circle cx="138" cy="102" r="2.8" fill="#1A110B"/>
+                                <path d="M120,100 L117,118 L124,120" stroke="#7D4927" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+                                <path d="M106,129 Q120,124 134,129" stroke="#1F1715" stroke-width="3" fill="none" stroke-linecap="round"/>
+                                <path d="M96,144 Q120,157 144,144" stroke="#1F1715" stroke-width="4" fill="none" stroke-linecap="round"/>
+                                <path d="M109,135 Q120,143 131,135" stroke="#632B1E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <span class="text-xs font-bold tracking-wider text-gold-400 uppercase" data-i18n="groomHonorific">
+                        அன்புச்செல்வன் • மணமகன்
+                    </span>
+                    <h2 class="font-tamilSerif couple-name-fluid font-extrabold text-gold-100 mt-1" data-i18n="groomName">
+                        உ.இரா.முகிலன்
+                    </h2>
+                    <div class="inline-block mt-1.5 px-3 py-0.5 rounded-full bg-gold-500/15 border border-gold-400/35 text-gold-300 text-xs font-semibold">
+                        B.E., Mech
+                    </div>
+                    <p class="mt-3 text-xs sm:text-sm text-gold-200/80 leading-relaxed max-w-xs mx-auto" data-i18n="groomBio">
+                        இயந்திரவியல் பொறியாளர் • பண்பும் அன்பும் நிறைந்த இனிய உள்ளம்
+                    </p>
+                </div>
+
+                <!-- BRIDE PORTFOLIO CARD -->
+                <div class="royal-card rounded-3xl p-5 sm:p-7 flex flex-col items-center text-center relative group transition-all duration-500 animate-float-delayed">
+                    <!-- Corner Flourishes -->
+                    <span class="absolute top-3 left-3 w-4 h-4 sm:w-5 sm:h-5 border-t-2 border-l-2 border-gold-400/70 rounded-tl-lg"></span>
+                    <span class="absolute top-3 right-3 w-4 h-4 sm:w-5 sm:h-5 border-t-2 border-r-2 border-gold-400/70 rounded-tr-lg"></span>
+
+                    <!-- Animated Royal Frame & Portrait -->
+                    <div class="relative w-40 h-40 sm:w-48 sm:h-48 mx-auto mb-4">
+                        <!-- Spinning Mandala Halo -->
+                        <svg class="absolute -inset-2.5 w-[calc(100%+20px)] h-[calc(100%+20px)] text-gold-400/40 animate-spin-mandala pointer-events-none" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="100" cy="100" r="92" stroke-dasharray="6 4"/>
+                            <circle cx="100" cy="100" r="84"/>
+                        </svg>
+
+                        <!-- Portrait Container -->
+                        <div id="bride-frame" class="relative w-full h-full rounded-full overflow-hidden border-4 border-gold-400 shadow-[0_0_30px_rgba(212,175,55,0.45)] bg-gradient-to-b from-rose-950 to-royal-950">
+                            <!-- Bride Uploaded Image with Seamless SVG Fallback -->
+                            <img src="bride.jpg" alt="K. Muhil Rushmitha" class="w-full h-full object-cover object-top" onerror="this.style.display='none'; document.getElementById('bride-svg-portrait').classList.remove('hidden');">
+                            <!-- Custom Illustrated SVG Portrait Fallback of Bride -->
+                            <svg id="bride-svg-portrait" class="hidden w-full h-full object-cover" viewBox="0 0 240 240">
+                                <defs>
+                                    <radialGradient id="brideBg" cx="50%" cy="40%" r="60%">
+                                        <stop offset="0%" stop-color="#2D6A4F"/>
+                                        <stop offset="65%" stop-color="#1B4332"/>
+                                        <stop offset="100%" stop-color="#081C15"/>
+                                    </radialGradient>
+                                    <linearGradient id="skinToneBride" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#D4966A"/>
+                                        <stop offset="100%" stop-color="#AA6B43"/>
+                                    </linearGradient>
+                                    <linearGradient id="brideSageSilk" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#6B8E78"/>
+                                        <stop offset="60%" stop-color="#4A6B56"/>
+                                        <stop offset="100%" stop-color="#2F4A39"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="240" height="240" fill="url(#brideBg)"/>
+                                <path d="M68,95 C64,145 58,195 65,235 L175,235 C182,195 176,145 172,95 C170,42 70,42 68,95 Z" fill="#140E0E"/>
+                                <path d="M40,240 C48,185 80,174 120,174 C160,174 192,185 200,240 Z" fill="url(#brideSageSilk)"/>
+                                <path d="M132,175 L195,240 M144,175 L205,240" stroke="#F3E5AB" stroke-width="5"/>
+                                <path d="M98,174 L120,206 L142,174" fill="none" stroke="#F3E5AB" stroke-width="2.5"/>
+                                <rect x="106" y="138" width="28" height="38" rx="12" fill="#AA6B43"/>
+                                <path d="M104,172 Q120,192 136,172" stroke="#F9E596" stroke-width="1.8" fill="none"/>
+                                <circle cx="81" cy="118" r="3" fill="#F9E596"/>
+                                <circle cx="159" cy="118" r="3" fill="#F9E596"/>
+                                <path d="M84,88 C84,56 156,56 156,88 L153,118 C150,141 135,153 120,153 C105,153 90,141 87,118 Z" fill="url(#skinToneBride)"/>
+                                <path d="M82,96 C82,58 112,48 122,48 C134,48 158,58 158,96 C152,72 135,63 122,61 C107,63 88,72 82,96 Z" fill="#140E0E"/>
+                                <circle cx="120" cy="83" r="2.4" fill="#8B2635"/>
+                                <path d="M94,94 Q104,89 113,94" stroke="#181211" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+                                <path d="M127,94 Q136,89 146,94" stroke="#181211" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+                                <ellipse cx="104" cy="103" rx="6" ry="3.8" fill="#FFF"/>
+                                <circle cx="104" cy="103" r="2.8" fill="#1A110B"/>
+                                <ellipse cx="136" cy="103" rx="6" ry="3.8" fill="#FFF"/>
+                                <circle cx="136" cy="103" r="2.8" fill="#1A110B"/>
+                                <path d="M120,101 L118,116 L123,118" stroke="#854E2B" stroke-width="2" fill="none" stroke-linecap="round"/>
+                                <path d="M107,130 Q120,142 133,130" stroke="#5C2328" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                                <path d="M110,131 Q120,138 130,131" fill="#FFF8DC"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <span class="text-xs font-bold tracking-wider text-gold-400 uppercase" data-i18n="brideHonorific">
+                        அன்புச்செல்வி • மணமகள்
+                    </span>
+                    <h2 class="font-tamilSerif couple-name-fluid font-extrabold text-gold-100 mt-1" data-i18n="brideName">
+                        கோ.முகில்ருஷ்மிதா
+                    </h2>
+                    <div class="inline-block mt-1.5 px-3 py-0.5 rounded-full bg-gold-500/15 border border-gold-400/35 text-gold-300 text-xs font-semibold">
+                        B.Tech., IT
+                    </div>
+                    <p class="mt-3 text-xs sm:text-sm text-gold-200/80 leading-relaxed max-w-xs mx-auto" data-i18n="brideBio">
+                        தகவல் தொழில்நுட்பப் பட்டதாரி • புன்னகையும் பண்பும் கொண்ட இனியவர்
+                    </p>
+                </div>
+            </div>
+
+            <!-- Interactive Heart Blessing Button -->
+            <div class="mt-8 flex justify-center">
+                <button onclick="sendHeartBlessing(event)" class="group inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-full bg-gradient-to-r from-gold-600 via-gold-400 to-gold-500 text-royal-950 font-extrabold text-xs sm:text-sm shadow-[0_8px_25px_rgba(212,175,55,0.4)] hover:scale-105 active:scale-95 transition-all cursor-pointer">
+                    <span class="text-base sm:text-lg group-hover:scale-125 transition-transform">💐</span>
+                    <span data-i18n="sendBlessingBtn">நல்வாழ்த்துக்கள் தெரிவிக்க</span>
+                    <span id="blessing-count" class="px-2 py-0.5 rounded-full bg-royal-950 text-gold-300 text-xs font-bold">108</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 2: LIVE MUHURTHAM COUNTDOWN
+        ====================================================================== -->
+        <section class="w-full max-w-3xl mx-auto px-4 py-6 sm:py-8 reveal-on-scroll">
+            <div class="royal-card rounded-3xl p-5 sm:p-8 text-center">
+                <span class="text-xs tracking-widest text-gold-400 font-bold uppercase" data-i18n="countdownTitle">
+                    மங்கல நிகழ்விற்கான நேரக் கணக்கீடு
+                </span>
+
+                <div class="grid grid-cols-4 gap-2 sm:gap-4 mt-4 sm:mt-5 max-w-md sm:max-w-lg mx-auto">
+                    <div class="rounded-2xl bg-royal-950/90 border border-gold-500/35 py-3 px-1.5 sm:p-4">
+                        <div id="cd-days" class="font-display text-xl sm:text-3xl font-black text-gold-300">07</div>
+                        <div class="text-[10px] sm:text-xs text-gold-200/80 font-semibold mt-1" data-i18n="days">நாட்கள்</div>
+                    </div>
+                    <div class="rounded-2xl bg-royal-950/90 border border-gold-500/35 py-3 px-1.5 sm:p-4">
+                        <div id="cd-hours" class="font-display text-xl sm:text-3xl font-black text-gold-300">12</div>
+                        <div class="text-[10px] sm:text-xs text-gold-200/80 font-semibold mt-1" data-i18n="hours">மணி</div>
+                    </div>
+                    <div class="rounded-2xl bg-royal-950/90 border border-gold-500/35 py-3 px-1.5 sm:p-4">
+                        <div id="cd-mins" class="font-display text-xl sm:text-3xl font-black text-gold-300">00</div>
+                        <div class="text-[10px] sm:text-xs text-gold-200/80 font-semibold mt-1" data-i18n="mins">நிமிடங்கள்</div>
+                    </div>
+                    <div class="rounded-2xl bg-royal-950/90 border border-gold-500/35 py-3 px-1.5 sm:p-4">
+                        <div id="cd-secs" class="font-display text-xl sm:text-3xl font-black text-gold-300">00</div>
+                        <div class="text-[10px] sm:text-xs text-gold-200/80 font-semibold mt-1" data-i18n="secs">விநாடிகள்</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 3: EVENT SCHEDULE & VENUE DETAILS
+        ====================================================================== -->
+        <section class="w-full max-w-4xl mx-auto px-4 py-6 sm:py-8 reveal-on-scroll">
+            <div class="text-center mb-6">
+                <span class="text-xs tracking-widest text-gold-400 font-bold uppercase" data-i18n="eventSectionSub">
+                    விழா விவரங்கள்
+                </span>
+                <h2 class="font-tamilSerif section-title-fluid font-bold gold-gradient-text mt-1" data-i18n="eventSectionTitle">
+                    சுப முகூர்த்தம் &amp; இடம்
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 max-w-md md:max-w-none mx-auto">
+                <!-- Date Card -->
+                <div class="royal-card rounded-3xl p-5 sm:p-6 text-center flex flex-col items-center justify-center">
+                    <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-400/40 flex items-center justify-center text-2xl mb-3">
+                        📅
+                    </div>
+                    <div class="text-xs text-gold-400 font-bold uppercase tracking-wider" data-i18n="dateLabel">நாள்</div>
+                    <div class="font-display text-xl sm:text-2xl font-black text-gold-100 mt-1">13.12.2026</div>
+                    <div class="text-xs sm:text-sm text-gold-200/90 font-semibold mt-1" data-i18n="dayValue">ஞாயிற்றுக்கிழமை</div>
+                </div>
+
+                <!-- Muhurtham Time Card -->
+                <div class="royal-card rounded-3xl p-5 sm:p-6 text-center flex flex-col items-center justify-center">
+                    <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-400/40 flex items-center justify-center text-2xl mb-3">
+                        ⏰
+                    </div>
+                    <div class="text-xs text-gold-400 font-bold uppercase tracking-wider" data-i18n="timeLabel">நேரம்</div>
+                    <div class="font-tamilSerif text-lg sm:text-xl font-extrabold text-gold-100 mt-1" data-i18n="timeValue">காலை 10.00 - 12.00</div>
+                    <div class="text-xs sm:text-sm text-gold-200/90 font-semibold mt-1" data-i18n="timeSub">மணிக்குள் (சுப முகூர்த்தம்)</div>
+                </div>
+
+                <!-- Venue Card -->
+                <div class="royal-card rounded-3xl p-5 sm:p-6 text-center flex flex-col items-center justify-center">
+                    <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-400/40 flex items-center justify-center text-2xl mb-3">
+                        📍
+                    </div>
+                    <div class="text-xs text-gold-400 font-bold uppercase tracking-wider" data-i18n="venueLabel">இடம்</div>
+                    <div class="font-tamilSerif text-lg sm:text-xl font-extrabold text-gold-100 mt-1" data-i18n="venueName">ஸ்கந்தா மஹால்</div>
+                    <div class="text-xs sm:text-sm text-gold-200/90 font-semibold mt-1" data-i18n="venueAddress">சர்க்கரை ஆலை, அலங்காநல்லூர்</div>
+                </div>
+            </div>
+
+            <!-- Action Buttons: Calendar & Google Maps -->
+            <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md sm:max-w-none mx-auto">
+                <button onclick="downloadICS()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-gradient-to-r from-gold-500 to-gold-300 text-royal-950 font-extrabold text-xs sm:text-sm shadow-lg hover:brightness-110 active:scale-95 transition-all cursor-pointer">
+                    <span>🗓️</span>
+                    <span data-i18n="addCalendar">நாட்காட்டியில் சேமிக்க</span>
+                </button>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Skandha+Mahal+Alanganallur" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-royal-900 hover:bg-royal-800 border border-gold-400/60 text-gold-200 font-bold text-xs sm:text-sm shadow-lg active:scale-95 transition-all">
+                    <span>🗺️</span>
+                    <span data-i18n="openMaps">வழித்தடம் காண்க (Maps)</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 4: FAMILIES & PARENTS INVITATION
+        ====================================================================== -->
+        <section class="w-full max-w-4xl mx-auto px-4 py-6 sm:py-8 reveal-on-scroll">
+            <div class="text-center mb-6">
+                <span class="text-xs tracking-widest text-gold-400 font-bold uppercase" data-i18n="hostsTag">
+                    அனைவரையும் அன்புடன் அழைக்கின்றோம்
+                </span>
+                <h2 class="font-tamilSerif section-title-fluid font-bold gold-gradient-text mt-1" data-i18n="familiesTitle">
+                    இருவீட்டார் நல்வரவு
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 max-w-md md:max-w-none mx-auto">
+                <!-- Groom's Parents -->
+                <div class="royal-card rounded-3xl p-5 sm:p-7 text-center flex flex-col items-center justify-between">
+                    <div class="w-full">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-gold-500/15 border border-gold-400/40 text-gold-300 text-xs font-bold mb-3" data-i18n="groomParentsBadge">
+                            மணமகன் பெற்றோர்
+                        </span>
+                        <h3 class="font-tamilSerif text-lg sm:text-xl font-extrabold text-gold-100 leading-relaxed" data-i18n="groomParentsNames">
+                            கா.உதயகுமார் <span class="text-xs sm:text-sm font-semibold text-gold-300 block">(SPI.Cr.DR.TNSTC)</span>உ.ராணி
+                        </h3>
+                        <p class="mt-2 text-xs sm:text-sm text-gold-200/85 font-semibold" data-i18n="groomParentsPlace">
+                            சோழவந்தான்
+                        </p>
+                    </div>
+
+                    <div class="mt-4 pt-4 border-t border-gold-500/25 w-full flex flex-col sm:flex-row items-center justify-center gap-2">
+                        <a href="tel:9976158094" class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-royal-950/90 hover:bg-gold-500 hover:text-royal-950 border border-gold-400/45 text-gold-200 text-xs font-bold transition-colors">
+                            <span>📞</span>
+                            <span>99761 58094</span>
+                        </a>
+                        <a href="tel:9942526106" class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-royal-950/90 hover:bg-gold-500 hover:text-royal-950 border border-gold-400/45 text-gold-200 text-xs font-bold transition-colors">
+                            <span>📞</span>
+                            <span>99425 26106</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Bride's Parents -->
+                <div class="royal-card rounded-3xl p-5 sm:p-7 text-center flex flex-col items-center justify-between">
+                    <div class="w-full">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-gold-500/15 border border-gold-400/40 text-gold-300 text-xs font-bold mb-3" data-i18n="brideParentsBadge">
+                            மணமகள் பெற்றோர்
+                        </span>
+                        <h3 class="font-tamilSerif text-lg sm:text-xl font-extrabold text-gold-100 leading-relaxed" data-i18n="brideParentsNames">
+                            ஆ.கோபி &amp; கோமதி
+                        </h3>
+                        <p class="mt-2 text-xs sm:text-sm text-gold-200/85 font-semibold" data-i18n="brideParentsPlace">
+                            அலங்காநல்லூர்
+                        </p>
+                    </div>
+
+                    <div class="mt-4 pt-4 border-t border-gold-500/25 w-full flex items-center justify-center">
+                        <a href="tel:8838762862" class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-full bg-royal-950/90 hover:bg-gold-500 hover:text-royal-950 border border-gold-400/45 text-gold-200 text-xs font-bold transition-colors">
+                            <span>📞</span>
+                            <span>88387 62862</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 5: INTERACTIVE GUEST WISHES WALL
+        ====================================================================== -->
+        <section class="w-full max-w-3xl mx-auto px-4 py-6 sm:py-8 reveal-on-scroll">
+            <div class="royal-card rounded-3xl p-5 sm:p-8">
+                <div class="text-center mb-5 sm:mb-6">
+                    <span class="text-xs tracking-widest text-gold-400 font-bold" data-i18n="wishesSub">
+                        வாழ்த்து மடல்
+                    </span>
+                    <h2 class="font-tamilSerif section-title-fluid font-bold gold-gradient-text mt-1" data-i18n="wishesTitle">
+                        உங்கள் வாழ்த்துக்களைப் பகிருங்கள்
+                    </h2>
+                </div>
+
+                <form onsubmit="addGuestWish(event)" class="space-y-3">
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <input type="text" id="wish-name" required data-i18n-placeholder="wishNamePlaceholder" placeholder="உங்கள் பெயர் / Your Name" class="sm:col-span-1 w-full px-4 py-3 rounded-xl bg-royal-950/90 border border-gold-500/40 text-gold-100 placeholder-gold-200/40 text-sm focus:outline-none focus:border-gold-300">
+                        <input type="text" id="wish-msg" required data-i18n-placeholder="wishMsgPlaceholder" placeholder="வாழ்த்துச் செய்தி / Write your blessing..." class="sm:col-span-2 w-full px-4 py-3 rounded-xl bg-royal-950/90 border border-gold-500/40 text-gold-100 placeholder-gold-200/40 text-sm focus:outline-none focus:border-gold-300">
+                    </div>
+                    <div class="text-center pt-1">
+                        <button type="submit" class="w-full sm:w-auto px-6 py-3 rounded-full bg-gradient-to-r from-gold-500 to-gold-300 text-royal-950 font-extrabold text-sm shadow-lg hover:brightness-110 active:scale-95 transition-all cursor-pointer" data-i18n="postWishBtn">
+                            வாழ்த்து அனுப்புக ✨
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Sample & User Wishes List -->
+                <div id="wishes-list" class="mt-6 space-y-3 max-h-60 overflow-y-auto pr-1">
+                    <div class="p-3.5 rounded-2xl bg-royal-950/75 border border-gold-500/25">
+                        <div class="flex items-center justify-between text-xs text-gold-400 font-bold mb-1">
+                            <span>குடும்பத்தினர் &amp; நண்பர்கள்</span>
+                            <span>✨</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-gold-100/95 leading-relaxed">மணமக்கள் உ.இரா.முகிலன் &amp; கோ.முகில்ருஷ்மிதா இருவரும் எல்லா நலமும் வளமும் பெற்று வாழ்க வளமுடன்!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             FOOTER: CLOSING BLESSING & SHARE BUTTON
+        ====================================================================== -->
+        <footer class="w-full max-w-3xl mx-auto px-4 pt-6 pb-8 text-center">
+            <div class="inline-block px-6 py-3 rounded-full bg-gold-500/10 border border-gold-400/40 mb-5 max-w-full">
+                <p class="font-tamilSerif text-lg sm:text-2xl font-bold gold-gradient-text" data-i18n="closingBlessing">
+                    வாழ்க வளமுடன்...
+                </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-xs sm:max-w-none mx-auto">
+                <button onclick="copyInvitationLink()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-royal-800 hover:bg-royal-700 border border-gold-400/50 text-gold-200 text-xs sm:text-sm font-semibold transition-colors cursor-pointer">
+                    <span>🔗</span>
+                    <span id="copy-btn-text" data-i18n="shareInvite">அழைப்பிதழைப் பகிர்க</span>
+                </button>
+
+                <button onclick="rewrapInvitation()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-royal-950 hover:bg-royal-800 border border-gold-500/30 text-gold-300/85 text-xs sm:text-sm font-semibold transition-colors cursor-pointer">
+                    <span>🎁</span>
+                    <span data-i18n="replayWrap">அழைப்பிதழ் உறை காண்க</span>
+                </button>
+            </div>
+
+            <p class="mt-6 text-xs text-gold-200/50">
+                U. R. Mukilan &amp; K. Muhil Rushmitha • 13.12.2026 • Alanganallur
+            </p>
+        </footer>
+    </main>
+
+    <!-- Toast Notification Banner (No alert() used) -->
+    <div id="toast-banner" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 w-max max-w-[90vw] text-center px-5 py-2.5 rounded-full bg-gold-400 text-royal-950 font-bold text-xs sm:text-sm shadow-2xl opacity-0 pointer-events-none transition-all duration-300">
+        Copied!
+    </div>
+
+    <!-- =====================================================================
+         JAVASCRIPT: BILINGUAL DICTIONARY, UNWRAP ANIMATION, PARTICLES & TIMER
+    ====================================================================== -->
+    <script>
+        // 1. Bilingual Content Dictionary (Tamil & English)
+        const translations = {
+            ta: {
+                navBrand: "முகிலன் ❤️ முகில்ருஷ்மிதா",
+                coverTopTag: "✨ அன்புடன் அழைக்கிறோம் ✨",
+                coverCeremony: "மண உறுதி விழா",
+                coverDate: "13 • 12 • 2026",
+                tapToOpen: "திறக்கவும்",
+                coverHint: "அழைப்பிதழைத் திறக்க முத்திரையைத் தொடவும்",
+                kuralLabel: "திருக்குறள் • அறத்துப்பால்",
+                thirukkural: "“அன்பும் அறனும் உடைத்தாயின் இல்வாழ்க்கை<br class='hidden sm:inline'> பண்பும் பயனும் அது.”",
+                auspiciousSub: "சுப முகூர்த்த அழைப்பிதழ்",
+                mainEventTitle: "மண உறுதி விழா",
+                heroSubtitle: "இரு இதயங்கள் இணையும் இனிய தருணத்தில் தங்கள் அன்பையும் ஆசிகளையும் வழங்க அன்புடன் அழைக்கின்றோம்.",
+                groomHonorific: "அன்புச்செல்வன் • மணமகன்",
+                groomName: "உ.இரா.முகிலன்",
+                groomBio: "இயந்திரவியல் பொறியாளர் • பண்பும் அன்பும் நிறைந்த இனிய உள்ளம்",
+                brideHonorific: "அன்புச்செல்வி • மணமகள்",
+                brideName: "கோ.முகில்ருஷ்மிதா",
+                brideBio: "தகவல் தொழில்நுட்பப் பட்டதாரி • புன்னகையும் பண்பும் கொண்ட இனியவர்",
+                sendBlessingBtn: "நல்வாழ்த்துக்கள் தெரிவிக்க",
+                countdownTitle: "மங்கல நிகழ்விற்கான நேரக் கணக்கீடு",
+                days: "நாட்கள்",
+                hours: "மணி",
+                mins: "நிமிடங்கள்",
+                secs: "விநாடிகள்",
+                eventSectionSub: "விழா விவரங்கள்",
+                eventSectionTitle: "சுப முகூர்த்தம் & இடம்",
+                dateLabel: "நாள்",
+                dayValue: "ஞாயிற்றுக்கிழமை",
+                timeLabel: "நேரம்",
+                timeValue: "காலை 10.00 - 12.00",
+                timeSub: "மணிக்குள் (சுப முகூர்த்தம்)",
+                venueLabel: "இடம்",
+                venueName: "ஸ்கந்தா மஹால்",
+                venueAddress: "சர்க்கரை ஆலை, அலங்காநல்லூர்",
+                addCalendar: "நாட்காட்டியில் சேமிக்க",
+                openMaps: "வழித்தடம் காண்க (Maps)",
+                hostsTag: "அனைவரையும் அன்புடன் அழைக்கின்றோம்",
+                familiesTitle: "இருவீட்டார் நல்வரவு",
+                groomParentsBadge: "மணமகன் பெற்றோர்",
+                groomParentsNames: "கா.உதயகுமார் <span class='text-xs sm:text-sm font-semibold text-gold-300 block'>(SPI.Cr.DR.TNSTC)</span>உ.ராணி",
+                groomParentsPlace: "சோழவந்தான்",
+                brideParentsBadge: "மணமகள் பெற்றோர்",
+                brideParentsNames: "ஆ.கோபி &amp; கோமதி",
+                brideParentsPlace: "அலங்காநல்லூர்",
+                wishesSub: "வாழ்த்து மடல்",
+                wishesTitle: "உங்கள் வாழ்த்துக்களைப் பகிருங்கள்",
+                wishNamePlaceholder: "உங்கள் பெயர்",
+                wishMsgPlaceholder: "உங்கள் வாழ்த்துச் செய்தியை எழுதுங்கள்...",
+                postWishBtn: "வாழ்த்து அனுப்புக ✨",
+                closingBlessing: "வாழ்க வளமுடன்...",
+                shareInvite: "அழைப்பிதழைப் பகிர்க",
+                replayWrap: "அழைப்பிதழ் உறை காண்க"
+            },
+            en: {
+                navBrand: "Mukilan ❤️ Muhil Rushmitha",
+                coverTopTag: "✨ Cordially Invited ✨",
+                coverCeremony: "Engagement Ceremony",
+                coverDate: "13 • 12 • 2026",
+                tapToOpen: "Tap to Open",
+                coverHint: "Tap the royal seal to unwrap the invitation",
+                kuralLabel: "Thirukkural • Verse 45",
+                thirukkural: "“If love and virtue grace the home,<br class='hidden sm:inline'> that life possesses both character and purpose.”",
+                auspiciousSub: "Auspicious Invitation",
+                mainEventTitle: "Engagement Ceremony",
+                heroSubtitle: "We joyfully invite you and your family to grace this auspicious occasion with your presence and blessings.",
+                groomHonorific: "Beloved Son • The Groom",
+                groomName: "U. R. Mukilan",
+                groomBio: "Mechanical Engineer • Warm-hearted, humble & full of grace",
+                brideHonorific: "Beloved Daughter • The Bride",
+                brideName: "K. Muhil Rushmitha",
+                brideBio: "Information Technology Graduate • Radiant smile & kind spirit",
+                sendBlessingBtn: "Send Heartfelt Blessings",
+                countdownTitle: "Countdown to the Auspicious Muhurtham",
+                days: "Days",
+                hours: "Hours",
+                mins: "Minutes",
+                secs: "Seconds",
+                eventSectionSub: "Event Schedule",
+                eventSectionTitle: "Muhurtham & Venue",
+                dateLabel: "Date",
+                dayValue: "Sunday",
+                timeLabel: "Muhurtham Time",
+                timeValue: "10:00 AM - 12:00 PM",
+                timeSub: "Auspicious Morning Hours",
+                venueLabel: "Venue",
+                venueName: "Skandha Mahal",
+                venueAddress: "Sugar Mill (Sarkkarai Aalai), Alanganallur",
+                addCalendar: "Save to Calendar",
+                openMaps: "View Directions (Maps)",
+                hostsTag: "We Cordially Invite Everyone",
+                familiesTitle: "With Best Compliments From",
+                groomParentsBadge: "Groom's Parents",
+                groomParentsNames: "K. Udhayakumar <span class='text-xs sm:text-sm font-semibold text-gold-300 block'>(SPI.Cr.DR.TNSTC)</span>U. Rani",
+                groomParentsPlace: "Sholavandan",
+                brideParentsBadge: "Bride's Parents",
+                brideParentsNames: "A. Gopi &amp; Gomathi",
+                brideParentsPlace: "Alanganallur",
+                wishesSub: "Blessing Wall",
+                wishesTitle: "Leave Your Wishes for the Couple",
+                wishNamePlaceholder: "Your Name",
+                wishMsgPlaceholder: "Write your blessing message...",
+                postWishBtn: "Send Blessing ✨",
+                closingBlessing: "May You Live With Prosperity...",
+                shareInvite: "Share Invitation",
+                replayWrap: "Replay Wrap Cover"
+            }
+        };
+
+        let currentLang = 'ta';
+
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+
+            // Update Toggle Button Active Styles
+            const btnTa = document.getElementById('btn-lang-ta');
+            const btnEn = document.getElementById('btn-lang-en');
+
+            if (lang === 'ta') {
+                btnTa.className = "px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[11px] sm:text-sm font-bold transition-all duration-300 bg-gradient-to-r from-gold-500 to-gold-300 text-royal-950 shadow";
+                btnEn.className = "px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[11px] sm:text-sm font-bold transition-all duration-300 text-gold-200 hover:text-white";
+            } else {
+                btnEn.className = "px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[11px] sm:text-sm font-bold transition-all duration-300 bg-gradient-to-r from-gold-500 to-gold-300 text-royal-950 shadow";
+                btnTa.className = "px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[11px] sm:text-sm font-bold transition-all duration-300 text-gold-200 hover:text-white";
+            }
+
+            // Update all text elements
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    el.innerHTML = translations[lang][key];
+                }
+            });
+
+            // Update placeholders
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                const key = el.getAttribute('data-i18n-placeholder');
+                if (translations[lang][key]) {
+                    el.placeholder = translations[lang][key];
+                }
+            });
+        }
+
+        // 2. Wrap-Open Invitation Animation
+        function unwrapInvitation() {
+            const overlay = document.getElementById('wrap-overlay');
+            overlay.classList.add('unwrapped');
+            burstCelebrationPetals();
+
+            setTimeout(() => {
+                overlay.style.visibility = 'hidden';
+                overlay.style.opacity = '0';
+                triggerScrollReveal();
+            }, 950);
+        }
+
+        function rewrapInvitation() {
+            const overlay = document.getElementById('wrap-overlay');
+            overlay.style.visibility = 'visible';
+            overlay.style.opacity = '1';
+            // Force reflow
+            void overlay.offsetWidth;
+            overlay.classList.remove('unwrapped');
+        }
+
+        // 3. Interactive Blessing Counter & Floating Hearts
+        let blessingCount = 108;
+        function sendHeartBlessing(e) {
+            blessingCount++;
+            document.getElementById('blessing-count').textContent = blessingCount;
+
+            const symbols = ['❤️', '💐', '✨', '🌸', '💍'];
+            for (let i = 0; i < 6; i++) {
+                const span = document.createElement('span');
+                span.className = 'heart-particle text-xl sm:text-2xl';
+                span.textContent = symbols[i % symbols.length];
+                const offsetX = (Math.random() - 0.5) * 90;
+                span.style.left = `${e.clientX + offsetX}px`;
+                span.style.top = `${e.clientY - 10}px`;
+                document.body.appendChild(span);
+                setTimeout(() => span.remove(), 1200);
+            }
+        }
+
+        // 5. Guest Wishes Wall
+        function addGuestWish(e) {
+            e.preventDefault();
+            const nameInput = document.getElementById('wish-name');
+            const msgInput = document.getElementById('wish-msg');
+            const list = document.getElementById('wishes-list');
+
+            const card = document.createElement('div');
+            card.className = 'p-3.5 rounded-2xl bg-royal-950/90 border border-gold-400/50 transition-all';
+            card.innerHTML = `
+                <div class="flex items-center justify-between text-xs text-gold-300 font-bold mb-1">
+                    <span>${escapeHTML(nameInput.value)}</span>
+                    <span>💐</span>
+                </div>
+                <p class="text-sm text-gold-100">${escapeHTML(msgInput.value)}</p>
+            `;
+            list.prepend(card);
+
+            nameInput.value = '';
+            msgInput.value = '';
+            showToast(currentLang === 'ta' ? 'உங்கள் வாழ்த்து சேர்க்கப்பட்டது 💐' : 'Your blessing has been posted 💐');
+        }
+
+        function escapeHTML(str) {
+            return str.replace(/[&<>'"]/g, tag => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'
+            }[tag]));
+        }
+
+        // 6. Live Countdown Timer to December 13, 2026 10:00 AM IST
+        const targetDate = new Date('2026-12-13T10:00:00+05:30').getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const diff = Math.max(0, targetDate - now);
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+            document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+            document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+        }
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // 7. Download .ICS Calendar File
+        function downloadICS() {
+            const icsContent = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Mukilan & Muhil Rushmitha Engagement//EN',
+                'BEGIN:VEVENT',
+                'DTSTART:20261213T043000Z',
+                'DTEND:20261213T063000Z',
+                'SUMMARY:Engagement Ceremony - U. R. Mukilan & K. Muhil Rushmitha',
+                'DESCRIPTION:Auspicious Engagement Ceremony (மண உறுதி விழா) of U. R. Mukilan & K. Muhil Rushmitha.',
+                'LOCATION:Skandha Mahal, Sugar Mill, Alanganallur',
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = 'Mukilan_Muhil_Rushmitha_Engagement.ics';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast(currentLang === 'ta' ? 'நிகழ்வு நாட்காட்டியில் சேமிக்கப்பட்டது 📅' : 'Saved to Calendar 📅');
+        }
+
+        // 8. Copy Invitation Text / Link
+        function copyInvitationLink() {
+            const shareText = currentLang === 'ta'
+                ? "அன்புச்செல்வன் உ.இரா.முகிலன் & அன்புச்செல்வி கோ.முகில்ருஷ்மிதா மண உறுதி விழா அழைப்பிதழ் | 13.12.2026 | ஸ்கந்தா மஹால், அலங்காநல்லூர்."
+                : "Engagement Invitation: U. R. Mukilan & K. Muhil Rushmitha | 13.12.2026 (10 AM - 12 PM) | Skandha Mahal, Alanganallur.";
+            
+            const tempInput = document.createElement('textarea');
+            tempInput.value = shareText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            showToast(currentLang === 'ta' ? 'அழைப்பிதழ் தகவல் நகலெடுக்கப்பட்டது!' : 'Invitation details copied!');
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast-banner');
+            toast.textContent = msg;
+            toast.classList.remove('opacity-0');
+            setTimeout(() => {
+                toast.classList.add('opacity-0');
+            }, 2500);
+        }
+
+        // 9. Scroll Reveal Observer
+        function triggerScrollReveal() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+        }
+
+        // 10. Festive Floating Petals & Golden Sparkles Canvas
+        const canvas = document.getElementById('festive-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        function createParticle(burst = false) {
+            const isPetal = Math.random() > 0.55;
+            return {
+                x: burst ? canvas.width / 2 + (Math.random() - 0.5) * 160 : Math.random() * canvas.width,
+                y: burst ? canvas.height / 2 : -20,
+                size: isPetal ? (Math.random() * 5 + 4) : (Math.random() * 2.5 + 1),
+                speedY: burst ? (Math.random() - 0.5) * 8 : (Math.random() * 1.1 + 0.4),
+                speedX: burst ? (Math.random() - 0.5) * 10 : (Math.random() - 0.5) * 0.8,
+                angle: Math.random() * Math.PI * 2,
+                spin: (Math.random() - 0.5) * 0.04,
+                isPetal,
+                color: isPetal
+                    ? (Math.random() > 0.5 ? 'rgba(229, 57, 53, 0.55)' : 'rgba(255, 179, 0, 0.55)')
+                    : 'rgba(249, 229, 150, 0.7)'
+            };
+        }
+
+        for (let i = 0; i < 36; i++) {
+            const p = createParticle(false);
+            p.y = Math.random() * canvas.height;
+            particles.push(p);
+        }
+
+        function burstCelebrationPetals() {
+            for (let i = 0; i < 45; i++) {
+                particles.push(createParticle(true));
+            }
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = particles.length - 1; i >= 0; i--) {
+                const p = particles[i];
+                p.x += p.speedX;
+                p.y += p.speedY;
+                p.angle += p.spin;
+
+                // Gravity pull for burst particles
+                if (p.speedY < 0.5) p.speedY += 0.08;
+
+                ctx.save();
+                ctx.translate(p.x, p.y);
+                ctx.rotate(p.angle);
+                ctx.fillStyle = p.color;
+
+                if (p.isPetal) {
+                    ctx.beginPath();
+                    ctx.ellipse(0, 0, p.size, p.size * 0.55, 0, 0, Math.PI * 2);
+                    ctx.fill();
+                } else {
+                    ctx.beginPath();
+                    ctx.arc(0, 0, p.size, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.restore();
+
+                if (p.y > canvas.height + 30) {
+                    if (particles.length > 42) {
+                        particles.splice(i, 1);
+                    } else {
+                        particles[i] = createParticle(false);
+                    }
+                }
+            }
+            requestAnimationFrame(animateParticles);
+        }
+
+        window.onload = function() {
+            animateParticles();
+            triggerScrollReveal();
+        };
+    </script>
+</body>
+</html>
